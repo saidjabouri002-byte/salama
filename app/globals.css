@@ -7,6 +7,9 @@
   --color-fog: #f2f3f6;
   --color-accent: #2b45e3;
   --color-accent-deep: #1c2fa8;
+  /* Vert WhatsApp, réservé aux boutons d’inscription. Texte foncé : le blanc y serait illisible. */
+  --color-signup: #25d366;
+  --color-signup-deep: #1ebe5a;
   --color-lavender: #e4e4fc;
   --color-sky: #d3eafb;
   --color-sage: #dcefdf;

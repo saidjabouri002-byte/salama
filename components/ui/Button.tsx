@@ -7,9 +7,9 @@ const base =
   "inline-flex min-h-12 items-center justify-center gap-2.5 rounded-control px-6 py-3 text-center text-[0.9375rem] leading-tight font-bold transition duration-200 ease-out";
 
 const variants = {
-  primary: "bg-accent text-white hover:bg-accent-deep active:translate-y-px",
+  primary: "bg-signup text-ink hover:bg-signup-deep active:translate-y-px",
+  accent: "bg-accent text-white hover:bg-accent-deep active:translate-y-px",
   secondary: "border border-ink/15 bg-white text-ink hover:border-accent hover:text-accent",
-  inverse: "bg-white text-accent-deep hover:bg-lavender active:translate-y-px",
 };
 
 type Variant = keyof typeof variants;
@@ -41,7 +41,7 @@ export function ButtonLink({
 }
 
 /**
- * Bouton d’inscription, identique partout.
+ * Bouton d’inscription, vert partout sauf sous la vidéo (`variant="accent"`, bleu).
  * Sans lien d’inscription, il mène aux tarifs ; dans la section Tarifs
  * (`atPricing`), il indique que les inscriptions ne sont pas encore ouvertes.
  */

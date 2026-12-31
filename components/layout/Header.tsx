@@ -33,7 +33,7 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-line bg-white">
       <div className="wrap flex h-18 items-center justify-between gap-6">
         <a href="#accueil" aria-label="Salama Rhilam, Programme SAP MM, retour en haut de page">
-          <Brand eager />
+          <Brand />
         </a>
 
         <nav aria-label="Navigation principale" className="hidden items-center gap-8 lg:flex">

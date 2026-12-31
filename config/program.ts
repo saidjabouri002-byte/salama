@@ -13,13 +13,17 @@ export const program = {
 
 export const hero = {
   category: "Programme SAP MM en ligne · Groupe pilote",
-  /** Une entrée par ligne : le titre reste toujours sur deux lignes. */
-  titleLines: ["13 semaines pour pratiquer", "SAP MM comme en entreprise"],
+  /** Les passages entre ** apparaissent en bleu et en gras. */
+  /** Une entrée par ligne sur grand écran. Sur mobile et tablette, le titre se répartit seul. */
+  titleLines: [
+    "Passe de débutant à futur **analyste SAP MM en 13 semaines**",
+    "grâce à un projet concret en conditions réelles d’entreprise",
+  ],
   description:
-    "Tu configures, tu testes et tu documentes un projet complet, en direct avec Salama Rhilam, consultant SAP S/4HANA certifié à Montréal. Tu termines avec un portfolio de 12 livrables.",
+    "Tu configures, tu testes et tu documentes un projet complet, en direct avec Salama Rhilam, consultant SAP S/4HANA certifié à Montréal. **Tu termines avec un portfolio de 12 livrables.**",
   /** Version courte pour mobile, afin de tenir sur deux lignes. */
   shortDescription:
-    "Un projet complet, en direct avec Salama Rhilam. Tu termines avec 12 livrables.",
+    "Un projet complet, en direct avec Salama Rhilam. **Tu termines avec 12 livrables.**",
   indicators: [
     { value: "13 semaines", label: "d’accompagnement" },
     { value: "Pratique", label: "sur un accès SAP" },

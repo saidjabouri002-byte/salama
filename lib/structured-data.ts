@@ -1,3 +1,4 @@
+import { plainText } from "@/components/ui/Highlight";
 import { faq, hero, mentor, pricing, program } from "@/config/program";
 import { site } from "@/config/site";
 
@@ -16,7 +17,7 @@ export const structuredData = {
     {
       "@type": "Course",
       name: "Programme SAP MM",
-      description: hero.description,
+      description: plainText(hero.description),
       inLanguage: "fr",
       provider: person,
       offers: Object.entries(pricing.currencies).map(([code, price]) => ({

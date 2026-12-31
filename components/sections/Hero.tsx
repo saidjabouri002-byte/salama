@@ -3,6 +3,7 @@ import {
   Award, Boxes, CalendarDays, FileCheck2, FolderOpen, Package, PackageCheck, Puzzle, ReceiptText, ShoppingCart, Truck,
   type LucideIcon,
 } from "lucide-react";
+import { Highlight } from "@/components/ui/Highlight";
 import { hero } from "@/config/program";
 import { tones, type Tone } from "@/lib/tones";
 import { cx } from "@/lib/cx";
@@ -30,24 +31,24 @@ export function Hero() {
     <section id="accueil" aria-labelledby="titre-hero" className="relative overflow-hidden pt-8 pb-16 sm:pt-12 lg:pb-24">
       <GhostIcon icon={Boxes} className="-left-24 top-24 size-72 -rotate-12 text-lavender opacity-55 max-lg:hidden lg:-left-14 lg:size-88" />
       <GhostIcon icon={Truck} className="-right-20 top-64 size-56 rotate-6 text-lavender opacity-55 max-lg:hidden lg:-right-6" />
-      <GhostIcon icon={Package} className="right-[12%] top-20 size-14 rotate-12 text-accent max-xl:hidden" />
+      <GhostIcon icon={Package} className="right-[5%] top-9 size-13 rotate-12 text-accent max-xl:hidden" />
 
       <div className="wrap relative">
-        <div className="mx-auto max-w-5xl text-center">
-          <p className="inline-block rounded-2xl bg-lavender px-4 py-2 text-sm font-bold text-lavender-ink">{hero.category}</p>
+        <div className="mx-auto max-w-6xl text-center">
+          <p className="inline-block rounded-2xl bg-apricot px-4 py-2 text-sm font-bold text-apricot-ink">{hero.category}</p>
           <h1
             id="titre-hero"
-            className="mt-5 text-[min(6.3vw,4.25rem)] leading-[1.1] font-extrabold tracking-[-0.035em] whitespace-nowrap"
+            className="mt-5 text-[clamp(1.25rem,6vw,1.75rem)] sm:text-[4.3vw] leading-[1.15] font-extrabold tracking-[-0.035em] text-balance lg:text-[min(3.05vw,2.5rem)] lg:whitespace-nowrap"
           >
             {hero.titleLines.map((line, i) => (
-              <span key={line} className="block">
-                {line}
+              <span key={line} className="lg:block">
+                <Highlight text={line} />
                 {i < hero.titleLines.length - 1 && " "}
               </span>
             ))}
           </h1>
-          <p className="mx-auto mt-4 max-w-4xl text-[min(3.7vw,1.125rem)] leading-relaxed text-balance md:hidden">{hero.shortDescription}</p>
-          <p className="mx-auto mt-5 max-w-4xl text-[min(1.95vw,1.125rem)] text-balance max-md:hidden">{hero.description}</p>
+          <p className="mx-auto mt-4 max-w-4xl text-[min(3.7vw,1.125rem)] leading-relaxed text-balance md:hidden"><Highlight text={hero.shortDescription} /></p>
+          <p className="mx-auto mt-5 max-w-4xl text-[min(1.95vw,1.125rem)] text-balance max-md:hidden"><Highlight text={hero.description} /></p>
         </div>
 
         <div className="mx-auto mt-7 max-w-4xl lg:mt-9">
@@ -56,7 +57,7 @@ export function Hero() {
 
         <div className="mx-auto max-w-4xl text-center">
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-            <RegisterButton />
+            <RegisterButton variant="accent" />
             <DownloadProgramButton />
           </div>
           <ul className="mx-auto mt-10 grid max-w-3xl grid-cols-2 gap-y-5 sm:grid-cols-4 sm:divide-x sm:divide-line">

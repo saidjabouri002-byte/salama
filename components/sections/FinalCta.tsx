@@ -12,7 +12,7 @@ export function FinalCta() {
         <div className="relative mx-auto max-w-3xl">
           <h2 id="titre-final" className="text-[2rem] leading-[1.1] font-extrabold tracking-[-0.03em] text-white sm:text-5xl lg:text-6xl">{finalCta.title}</h2>
           <p className="mx-auto mt-6 max-w-xl text-base sm:text-lg">{finalCta.description}</p>
-          <RegisterButton variant="inverse" className="mt-9 w-full sm:w-auto" />
+          <RegisterButton className="mt-9 w-full sm:w-auto" />
           <p className="mt-5 text-sm font-semibold">{finalCta.note}</p>
         </div>
       </div>
