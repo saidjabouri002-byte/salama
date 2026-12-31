@@ -7,6 +7,7 @@ import { Check } from "lucide-react";
 import { pricing, program, type CurrencyCode } from "@/config/program";
 import { cx } from "@/lib/cx";
 import { RegisterButton } from "./Button";
+import { Flag } from "./Flag";
 
 const codes: CurrencyCode[] = ["EUR", "CAD"];
 
@@ -40,7 +41,10 @@ export function PricingCard() {
                     currency === code ? "opacity-100" : "opacity-0",
                   )}
                 />
-                <span className="relative">{pricing.currencies[code].label}</span>
+                <span className="relative flex flex-col items-center gap-1.5 py-2 min-[400px]:flex-row min-[400px]:gap-2.5">
+                  <Flag code={code} />
+                  {pricing.currencies[code].label}
+                </span>
               </label>
             ))}
           </div>
