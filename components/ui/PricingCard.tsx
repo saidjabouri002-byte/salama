@@ -82,7 +82,8 @@ export function PricingCard() {
 
       <div className="bg-lavender p-6 sm:p-10">
         <h3 className="text-xl font-extrabold tracking-tight">Compris dans le prix</h3>
-        <figure className="mx-auto mt-5 w-full max-w-72">
+        {/* 1.875rem = icône + espace : la photo démarre au niveau du texte de la liste. */}
+        <figure className="mt-5 max-w-80 pl-7.5">
           <Image
             src="/images/pack-programme-sap-mm.webp"
             alt="Salama Rhilam entouré du contenu du programme : modules, cahier, séances en direct, simulations et livrables"
@@ -91,7 +92,7 @@ export function PricingCard() {
             sizes="288px"
             className="h-auto w-full"
           />
-          <figcaption className="mt-2 text-center text-xs">Visuel d’illustration</figcaption>
+          <figcaption className="mt-2 text-xs">Visuel d’illustration</figcaption>
         </figure>
         <ul className="mt-6 space-y-4">
           {pricing.included.map((item) => (
